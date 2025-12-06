@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+}
+
+.container {
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    padding: 20px;
+}
+
+.search-container {
+    margin-bottom: 30px;
+}
+
+#cityInput {
+    width: 70%;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 25px 0 0 25px;
+    font-size: 16px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.9);
+}
+
+#getWeatherBtn {
+    width: 30%;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 0 25px 25px 0;
+    background: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+#getWeatherBtn:hover {
+    background: #45a049;
+}
+
+.weather-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    display: none;
+}
+
+.weather-icon {
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+#cityName {
+    font-size: 2rem;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.temperature {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #4CAF50;
+}
+
+.description {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+    color: #666;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.detail {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.label {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.detail span:last-child {
+    font-weight: bold;
+    color: #333;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 10px;
+    }
+    
+    .search-container {
+        margin-bottom: 20px;
+    }
+    
+    #cityInput, #getWeatherBtn {
+        width: 100%;
+        border-radius: 25px;
+        margin-bottom: 10px;
+    }
+    
+    #getWeatherBtn {
+        border-radius: 25px;
+    }
+    
+    .weather-card {
+        padding: 20px;
+    }
+    
+    .details {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
